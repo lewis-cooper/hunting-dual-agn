@@ -1,7 +1,8 @@
 # Hunting Dual AGN
 
 Analysis code for *Hunting arcsecond-scale dual and lensed quasars in wide-field
-surveys*, by Lewis M. Cooper, Vasily Belokurov and Sergey E. Koposov.
+surveys*, by Lewis M. Cooper, Vasily Belokurov and Sergey E. Koposov. Paper can be found 
+at [https://arxiv.org/abs/2611.38152](https://arxiv.org/abs/2611.38152).
 
 The repository searches for close quasar pairs through Gaia neighbours and
 Legacy Surveys imaging. It builds component measurements, scores resolved
